@@ -1,5 +1,6 @@
-| Column Name |      DataType      |  Details |
-|-------------|:------------------:|:---------|
-| col 1 is    |  left-aligned      | $1600    |
-| col 2 is    |    centered        |   $12    |
-| col 3 is    | right-aligned      |    $1    |
+| Column Name |  DataType |  Details |
+|:-----------:|:---------:|:---------|
+| first_name  |   string  | $1600    |
+| last_name   |   string  |   $12    |
+| email       |   string  |    $1    |
+| password    |.  string  |
